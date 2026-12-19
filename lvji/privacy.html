@@ -79,7 +79,7 @@
   <article id="zh" class="lang-section" lang="zh-CN">
     <span class="badge">简体中文</span>
     <h1>旅记 · 隐私政策</h1>
-    <p class="meta">开发者：小橙子工作室 · 更新日期：2026年12月17日 · 联系邮箱：linguisheng1992@gmail.com · 适用于 iOS 版旅记</p>
+    <p class="meta">开发者：小橙子工作室 · 更新日期：2026年12月19日 · 联系邮箱：linguisheng1992@gmail.com · 适用于 iOS 版旅记</p>
 
     <p class="lead">旅记是一款在你手机本机运行、记录旅程并剪辑短片的 App。这份页面说明它具体碰哪些数据、不碰哪些数据。本 App 完全免费，App 内没有购买项目。</p>
 
@@ -95,7 +95,19 @@
     <p>生成拍摄脚本时，只把目的地、天数、想记录的方向、给谁看、语气、目标时长和已核实的备注发给 DeepSeek（杭州深度求索）。视频、照片、缩略图、位置坐标和成片不会发出。</p>
     <p>AI 城市内容由 DeepSeek 提供，模型 <code>deepseek-chat</code>，请求发送到中国境内服务器处理。DeepSeek 自身的数据处理规则见其官方隐私政策：<a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html" rel="noopener">DeepSeek 隐私政策</a>。</p>
 
-    <h2>四、权限逐项用途</h2>
+    <h2>四、AI 脚本与 DeepSeek</h2>
+    <p>AI 城市内容（AI 生成拍摄脚本）由 DeepSeek（杭州深度求索人工智能基础技术研究有限公司）提供，模型 <code>deepseek-chat</code>。用途只有：根据你填写的城市、天数、风格等文字生成拍摄脚本，不用于其他用途。</p>
+    <p>只有你主动点生成并同意后才会联网发送，发送的只是你填写的文字：目的地（城市或区域）、天数、想记录的方向、给谁看、语气、目标时长和已核实的备注。照片、视频、缩略图、位置坐标和成片都不会发送。</p>
+    <p><strong>首次使用前先过同意页。</strong>第一次把文字发给 AI 服务前，App 会弹出「使用 AI 前确认」页，写明发送内容、用途、接收方、处理地点，并附 DeepSeek 隐私政策链接；点「同意并继续」后才会发送。不同服务分别询问；在「AI 与隐私」里关闭「允许使用 AI 生成内容」会撤回同意，下次使用前重新征求同意。点「暂不使用 AI」也能继续拍摄、整理和导出，只影响 AI 生成。</p>
+    <p><strong>DeepSeek 对数据的处理（照官方原文）：</strong></p>
+    <ul>
+      <li><strong>会不会拿来训练模型：</strong>《DeepSeek 隐私政策》（更新日期、生效日期：2026年2月10日）「一、2. 智能对话」原文：「为向您提供连续、高质量的服务，在经安全加密技术处理和去标识化前提下，我们可能会将服务所收集的输入及对应输出，用于DeepSeek模型训练和服务的优化。如您拒绝将您的数据用于模型训练，可以在产品内通过关闭“数据用于优化体验”来选择退出，关闭后您的输入和输出不会再用于我们的模型训练。」同时，《DeepSeek 开放平台服务协议》（更新日期：2026年4月22日，生效日期：2026年4月29日）5.5 条原文：「我们会按照《DeepSeek隐私政策》收集、处理您作为个人信息主体在使用开放平台服务时产生和提供的个人信息。您的终端用户访问您基于开放平台开发的下游系统、应用或功能时，其被收集的个人信息的处理规则不在该隐私政策的说明范围内，您作为该场景下个人信息处理活动的处理者应当向终端用户披露相关个人信息保护规则。」API 调用数据的具体训练使用与退出方式，以 DeepSeek 官方政策及开放平台账户设置为准。</li>
+      <li><strong>数据保存期限：</strong>《DeepSeek 隐私政策》「五、2. 存储信息的期限」没有单独写明 API 输入文字的具体保存天数，原文为：「我们仅在为提供DeepSeek之目的所必需的期间内保留您的个人信息：例如：手机号码：当您使用手机号码注册登录时，我们需要持续保留您的手机号码，以便于向您提供正常的服务、应对您可能的查询和客诉，并保障您的账号和系统安全。对话记录：我们需要保留您的对话记录以向您展示对话历史。如果您注销账号、主动删除个人信息或超出必要的期限后，我们将对您的个人信息进行删除或匿名化处理，但以下情况除外：遵从法律法规有关信息留存的要求（例如：《网络安全法》规定：采取监测、记录网络运行状态、网络安全事件的技术措施，并按照规定留存相关的网络日志不少于六个月）。出于财务、审计、争议解决等目的需要合理延长期限的。当本服务发生停止运营的情形时，DeepSeek将采取包括发送通知和公告形式通知您，并在法律法规要求的期限内删除服务器中留存的您的个人信息。」具体保存期限以 DeepSeek 官方政策为准。</li>
+      <li><strong>数据在哪里处理：</strong>App 内同意页写明「请求发送到 DeepSeek 位于中国境内的服务器处理。」《DeepSeek 隐私政策》「五、1. 存储信息的地点」原文：「我们依照法律法规的规定，将在境内运营过程中收集和产生的您的个人信息存储于中华人民共和国境内。目前，我们不会将上述信息传输至境外，如果我们向境外传输，会严格遵守中国的相关法律、监管政策，并会遵循相关国家规定或者征求您的同意。」</li>
+    </ul>
+    <p>以上引用自 DeepSeek 官方中文文件：<a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html" rel="noopener">《DeepSeek 隐私政策》</a>（2026年2月10日更新、生效）、<a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-open-platform-terms-of-service.html" rel="noopener">《DeepSeek 开放平台服务协议》</a>（2026年4月22日更新，2026年4月29日生效）。政策可能更新，最新内容以 DeepSeek 官方页面为准。</p>
+
+    <h2>五、权限逐项用途</h2>
     <table>
       <tr><th>相机</th><td>用于拍摄旅行视频，并将你选择保留的录像导入当前旅程。</td></tr>
       <tr><th>麦克风</th><td>用于在旅行录像中保留人物对白和现场环境原声。</td></tr>
@@ -106,11 +118,11 @@
       <tr><th>本地网络</th><td>用于连接你填写的本地 AI 服务，只发送页面中列出的生成需求文字。</td></tr>
     </table>
 
-    <h2>五、备份：存在本机不等于异地备份</h2>
+    <h2>六、备份：存在本机不等于异地备份</h2>
     <p>存在本机不等于异地备份。换机或卸载前，请先在「设置」里备份旅程；备份包含原片、剪辑、已导出成片和封面。</p>
     <p>空间不够时，到「视频」页上方的占用卡片点「清理建议」，先看会删什么再决定。</p>
 
-    <h2>六、我们不做的事</h2>
+    <h2>七、我们不做的事</h2>
     <ul>
       <li>不注册账号、不收集手机号或邮箱，App 内没有登录入口。</li>
       <li>不接入广告 SDK、不做用户画像、不跨 App 追踪。</li>
@@ -119,7 +131,7 @@
       <li>本 App 免费提供，App 内没有内购或付费项目。</li>
     </ul>
 
-    <h2>七、联系与变更</h2>
+    <h2>八、联系与变更</h2>
     <p>开发者：小橙子工作室<br>联系邮箱：linguisheng1992@gmail.com</p>
     <p>对这份政策有疑问，或需要了解某一次具体的数据处理，可通过上述联系方式或 App Store 商品页的开发者联系方式与我们联系。政策如有实质变更，会先更新本页面的更新日期，并在 App 内「关于 · 数据与隐私」同步修改后再发布新版本。</p>
   </article>
@@ -128,7 +140,7 @@
   <article id="en" class="lang-section" lang="en">
     <span class="badge">English</span>
     <h1>Travel Shooting Script · Privacy Policy</h1>
-    <p class="meta">Developer: Little Orange Studio · Last Updated: December 17, 2026 · Contact: linguisheng1992@gmail.com · Applies to the iOS app</p>
+    <p class="meta">Developer: Little Orange Studio · Last Updated: December 19, 2026 · Contact: linguisheng1992@gmail.com · Applies to the iOS app</p>
 
     <p class="lead">Travel Shooting Script runs locally on your iPhone so you can capture travel clips and edit short videos. Here is a clear breakdown of what data the app touches—and what it never touches. This app is completely free, with no in-app purchases.</p>
 
@@ -144,7 +156,19 @@
     <p>When generating a shooting script, only your destination, days, capture focus, audience, tone, target duration, and verified notes are sent to DeepSeek (Hangzhou DeepSeek). Videos, photos, thumbnails, location coordinates, and exported videos are never sent.</p>
     <p>AI City Content is powered by DeepSeek using the <code>deepseek-chat</code> model, with requests processed on servers in mainland China. For details on how DeepSeek handles data, see DeepSeek's official Privacy Policy: <a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html" rel="noopener">DeepSeek Privacy Policy</a>.</p>
 
-    <h2>4. Permissions Breakdown</h2>
+    <h2>4. AI Scripts and DeepSeek</h2>
+    <p>AI City Content (AI-generated shooting scripts) is provided by DeepSeek (Hangzhou DeepSeek Artificial Intelligence Basic Technology Research Co., Ltd.) using the <code>deepseek-chat</code> model. It is used only to generate a shooting script from the text you enter, such as city, number of days, and style; it is not used for any other purpose.</p>
+    <p>The app connects to the internet for AI only after you actively tap to generate and give consent. It sends only the text you enter: destination (city or region), number of days, what you want to capture, intended audience, tone, target duration, and verified notes. Photos, videos, thumbnails, location coordinates, and finished videos are never sent.</p>
+    <p><strong>You must pass a consent screen before first use.</strong> The first time text is sent to an AI service, the app shows the “Before Using AI” screen explaining what is sent, the purpose, the recipient, the processing location, and a link to the DeepSeek Privacy Policy. Nothing is sent until you tap “Agree &amp; Continue.” Consent is asked separately for each service. Turning off “Allow AI-generated content” in “AI &amp; Privacy” withdraws consent; you'll be asked again next time. Tapping “Not Now” still lets you shoot, organize, and export; only AI generation is affected.</p>
+    <p><strong>How DeepSeek handles data (quoted and translated from the official Chinese texts):</strong></p>
+    <ul>
+      <li><strong>Model training:</strong> The DeepSeek Privacy Policy (updated and effective February 10, 2026), Part I, 2 “Smart Conversation,” states: “To provide you with continuous, high-quality services, after secure encryption and de-identification, we may use the inputs collected by the service and their corresponding outputs for DeepSeek model training and service optimization. If you refuse the use of your data for model training, you can opt out in the product by turning off ‘Data used to improve experience’; after turning it off, your inputs and outputs will no longer be used for our model training.” The same policy and the DeepSeek Open Platform Terms of Service (updated April 22, 2026; effective April 29, 2026), clause 5.5, also state: “We will collect and process your personal information as a personal information subject when you use the Open Platform services in accordance with the DeepSeek Privacy Policy. When your end users access downstream systems, applications, or functions developed based on the Open Platform, the processing rules for personal information collected from them are outside the scope of this Privacy Policy; you, as the personal information processor in that scenario, should disclose the relevant personal information protection rules to end users.” The specific training use and opt-out settings for API calls are subject to DeepSeek's official policies and Open Platform account settings.</li>
+      <li><strong>Retention period:</strong> The DeepSeek Privacy Policy, Part V, 2 “Retention Period” does not state a specific number of days for API input text. It states: “We retain your personal information only for the period necessary to fulfill the purposes of providing DeepSeek: for example, phone number: when you register and log in with your phone number, we need to keep your phone number continuously to provide normal services, respond to your possible inquiries and customer complaints, and safeguard your account and system security. Conversation records: we need to retain your conversation records to show you your conversation history. If you cancel your account, actively delete your personal information, or exceed the necessary retention period, we will delete or anonymize your personal information, except: compliance with legal information retention requirements (for example, the Cybersecurity Law requires network logs to be retained for at least six months for monitoring and recording network operation status and cybersecurity incidents). Reasonable extension for financial, auditing, dispute resolution, and other purposes. When this service ceases operation, DeepSeek will notify you by notice and announcement, and will delete your personal information retained on its servers within the period required by laws and regulations.” Specific retention periods are subject to DeepSeek's official policies.</li>
+      <li><strong>Where data is processed:</strong> The in-app consent screen states: “Requests are processed on DeepSeek servers in mainland China.” The DeepSeek Privacy Policy, Part V, 1 “Storage Location,” states: “In accordance with laws and regulations, we store the personal information collected and generated during our domestic operations within the People's Republic of China. Currently, we do not transfer the above information overseas. If we transfer it overseas, we will strictly comply with relevant Chinese laws and regulatory policies and follow relevant national regulations or seek your consent.”</li>
+    </ul>
+    <p>Quoted and translated from DeepSeek's official Chinese documents: <a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html" rel="noopener">DeepSeek Privacy Policy</a> (updated and effective February 10, 2026) and <a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-open-platform-terms-of-service.html" rel="noopener">DeepSeek Open Platform Terms of Service</a> (updated April 22, 2026; effective April 29, 2026). Policies may change; the latest version on DeepSeek's official pages governs.</p>
+
+    <h2>5. Permissions Breakdown</h2>
     <table>
       <tr><th>Camera</th><td>Used to shoot travel videos and bring the clips you choose to keep into your current trip.</td></tr>
       <tr><th>Microphone</th><td>Used to record dialogue and ambient sound in your travel videos.</td></tr>
@@ -155,11 +179,11 @@
       <tr><th>Local Network</th><td>Used to connect to a local AI service you configure, sending only the generation prompt text listed on this page.</td></tr>
     </table>
 
-    <h2>5. Backups: Local Storage Is Not an Off-Site Backup</h2>
+    <h2>6. Backups: Local Storage Is Not an Off-Site Backup</h2>
     <p>Keeping files on your phone is not the same as having an off-site backup. Before switching phones or uninstalling, please back up your trips in <strong>Settings</strong> (backups include original clips, edits, exported videos, and covers).</p>
     <p>If you run low on storage, open the <strong>Videos</strong> tab, tap <strong>Cleanup Suggestions</strong> on the storage card at the top, and review what will be removed before deciding.</p>
 
-    <h2>6. What We Don't Do</h2>
+    <h2>7. What We Don't Do</h2>
     <ul>
       <li>No account registration, no phone number or email collection, and no login screen inside the app.</li>
       <li>No ad SDKs, no user profiling, and no cross-app tracking.</li>
@@ -168,7 +192,7 @@
       <li>The app is free to use and has no in-app purchases.</li>
     </ul>
 
-    <h2>7. Contact &amp; Policy Updates</h2>
+    <h2>8. Contact &amp; Policy Updates</h2>
     <p>Developer: Little Orange Studio<br>Contact Email: linguisheng1992@gmail.com</p>
     <p>If you have questions about this policy or want to know more about how data was handled in a specific action, please reach out via the contact details above or on our App Store product page. If there are material changes to this policy, we will update the date on this page and update <strong>About · Data &amp; Privacy</strong> inside the app before releasing a new version.</p>
   </article>
@@ -177,7 +201,7 @@
   <article id="ja" class="lang-section" lang="ja">
     <span class="badge">日本語</span>
     <h1>旅の撮影台本 · プライバシーポリシー</h1>
-    <p class="meta">開発者：Little Orange Studio · 更新日：2026年12月17日 · お問い合わせ：linguisheng1992@gmail.com · iOS 版に適用</p>
+    <p class="meta">開発者：Little Orange Studio · 更新日：2026年12月19日 · お問い合わせ：linguisheng1992@gmail.com · iOS 版に適用</p>
 
     <p class="lead">「旅の撮影台本」は、iPhone 本体内だけで動作し、旅の記録とショート動画の編集を行えるアプリです。本ページでは、本アプリが扱うデータと扱わないデータについてご説明します。本アプリは完全無料で、アプリ内課金はありません。</p>
 
@@ -193,7 +217,19 @@
     <p>撮影スクリプトを生成する際、目的地、日数、撮りたい方向性、視聴対象、トーン、目標の長さ、確認済みメモのみを DeepSeek（杭州深度求索）へ送信します。動画、写真、サムネイル、位置座標、完成動画は送信されません。</p>
     <p>AI 都市コンテンツは DeepSeek（モデル：<code>deepseek-chat</code>）により提供され、リクエストは中国国内のサーバーで処理されます。DeepSeek 自体のデータ取り扱いについては、公式プライバシーポリシー（<a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html" rel="noopener">DeepSeek プライバシーポリシー</a>）をご確認ください。</p>
 
-    <h2>4. 各アクセス権限の利用目的</h2>
+    <h2>4. AI 台本と DeepSeek</h2>
+    <p>AI 都市コンテンツ（AI による撮影台本生成）は DeepSeek（杭州深度求索人工智能基礎技術研究有限公司）が提供し、モデルは <code>deepseek-chat</code> です。入力した都市・日数・スタイルなどの文字から撮影台本を生成するためだけに使用され、その他の目的には使用されません。</p>
+    <p>通信が発生するのは、お客様がご自身で生成をタップし同意したときだけです。送信するのはお客様が入力した文字のみで、目的地（都市または地域）、日数、撮りたい方向性、視聴対象、トーン、目標の長さ、確認済みメモです。写真、動画、サムネイル、位置座標、完成動画は送信されません。</p>
+    <p><strong>初回利用前に同意画面を必ず通ります。</strong>AI サービスへ文字を送る初回に、「AI利用前の確認」画面を表示し、送信内容・用途・受け取り先・処理場所・DeepSeek プライバシーポリシーへのリンクを示します。「同意して続ける」をタップするまで送信しません。同意はサービスごとに確認します。「AIとプライバシー」で「AIによるコンテンツ生成を許可」をオフにすると同意が撤回され、次回利用時に再度確認が表示されます。「今は AI を使わない」を選んでも撮影・整理・書き出しは利用でき、影響するのは AI 生成のみです。</p>
+    <p><strong>DeepSeek によるデータの取り扱い（公式中国語原文より）：</strong></p>
+    <ul>
+      <li><strong>モデル学習に使われるか：</strong>《DeepSeek プライバシーポリシー》（更新日・発効日：2026年2月10日）「一、2. スマート対話」の原文（和訳）：「お客様に継続的で高品質なサービスを提供するため、安全な暗号化技術による処理と仮名化を前提に、当社は本サービスが収集した入力および対応する出力を、DeepSeek のモデル訓練およびサービスの最適化に利用する場合があります。データのモデル訓練への利用を望まない場合は、製品内で『データを最適化体験に利用する』をオフにすることで拒否でき、オフにすると入力と出力は当社のモデル訓練に利用されません。」また、《DeepSeek オープンプラットフォームサービス規約》（更新日：2026年4月22日、発効日：2026年4月29日）5.5 条の原文（和訳）：「当社は《DeepSeek プライバシーポリシー》に従い、お客様がオープンプラットフォームサービスを利用する際に生じた個人情報を収集・処理します。お客様のエンドユーザーがオープンプラットフォームに基づいて開発されたダウンストリームのシステム・アプリ・機能にアクセスする際に収集される個人情報の取扱規則は、本プライバシーポリシーの対象外であり、お客様が当該場面の個人情報処理者としてエンドユーザーに関連ルールを開示する必要があります。」API 呼び出しデータの具体的な学習利用とオプトアウト設定は、DeepSeek の公式ポリシーおよびオープンプラットフォームのアカウント設定に従います。</li>
+      <li><strong>データの保存期間：</strong>《DeepSeek プライバシーポリシー》「五、2. 保存期間」には API への入力テキストの具体的な保存日数は明記されていません。原文（和訳）：「当社は DeepSeek を提供する目的に必要な期間に限り、お客様の個人情報を保持します。例えば：電話番号：お客様が電話番号で登録・ログインする場合、通常のサービス提供、お客様からのお問い合わせや苦情への対応、アカウントとシステムの安全確保のため、当社はお客様の電話番号を継続的に保持する必要があります。対話履歴：お客様に対話履歴を表示するため、当社はお客様の対話履歴を保持する必要があります。お客様がアカウントを削除した場合、個人情報を自ら削除した場合、または必要な期間を超えた場合、当社はお客様の個人情報を削除または匿名化します。ただし、以下の場合を除きます。法令による情報保持の要求（例：《サイバーセキュリティ法》により、ネットワークの運行状況やセキュリティ事象を監視・記録するため、関連するネットワークログを少なくとも6か月保持することが規定されています）。財務・監査・紛争解決などの目的で合理的に期間を延長する場合。本サービスが運営を停止する場合、DeepSeek は通知および公告によりお知らせし、法令で定める期間内にサーバーに保存されたお客様の個人情報を削除します。」具体的な保存期間は DeepSeek の公式ポリシーに従います。</li>
+      <li><strong>データの処理場所：</strong>アプリ内の同意画面には「リクエストは中国本土にある DeepSeek のサーバーへ送信され処理されます。」と記載されています。《DeepSeek プライバシーポリシー》「五、1. 保存場所」の原文（和訳）：「当社は法令に従い、中国国内での運営過程で収集・生成したお客様の個人情報を中華人民共和国国内に保存します。現在、当社は上記情報を海外へ移転しません。海外へ移転する場合は、中国の関連法令・規制政策を厳守し、関連する国の規定に従うか、お客様の同意を求めます。」</li>
+    </ul>
+    <p>上記は DeepSeek 公式中国語文書からの引用（和訳）です：<a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html" rel="noopener">《DeepSeek プライバシーポリシー》</a>（2026年2月10日更新・発効）、<a href="https://cdn.deepseek.com/policies/zh-CN/deepseek-open-platform-terms-of-service.html" rel="noopener">《DeepSeek オープンプラットフォームサービス規約》</a>（2026年4月22日更新、2026年4月29日発効）。ポリシーは変更される場合があり、最新内容は DeepSeek 公式ページに従います。</p>
+
+    <h2>5. 各アクセス権限の利用目的</h2>
     <table>
       <tr><th>カメラ</th><td>旅の動画を撮影し、残すと選んだ録画データを現在の旅へ取り込むために使用します。</td></tr>
       <tr><th>マイク</th><td>旅の動画に人物の会話や現地の環境音を残すために使用します。</td></tr>
@@ -204,11 +240,11 @@
       <tr><th>ローカルネットワーク</th><td>お客様が入力・設定したローカル AI サービスに接続するために使用し、本ページに記載した生成条件のテキストのみを送信します。</td></tr>
     </table>
 
-    <h2>5. バックアップについて：端末内保存は外部バックアップではありません</h2>
+    <h2>6. バックアップについて：端末内保存は外部バックアップではありません</h2>
     <p>端末内への保存は外部バックアップの代わりにはなりません。機種変更やアンインストールを行う前に、必ず「設定」から旅のバックアップを作成してください（元動画、編集内容、書き出し済み動画、カバーが含まれます）。</p>
     <p>容量が不足した場合は、「動画」タブ上部の使用量カードから「整理の提案」を開き、削除対象を確認したうえで操作してください。</p>
 
-    <h2>6. 当方が行わないこと</h2>
+    <h2>7. 当方が行わないこと</h2>
     <ul>
       <li>アカウント登録、電話番号・メールアドレスの収集は行いません。アプリ内にログイン画面もありません。</li>
       <li>広告 SDK の組み込み、ユーザープロファイリング、アプリをまたいだトラッキングは行いません。</li>
@@ -217,7 +253,7 @@
       <li>本アプリは無料で提供されており、アプリ内課金はありません。</li>
     </ul>
 
-    <h2>7. お問い合わせと改定</h2>
+    <h2>8. お問い合わせと改定</h2>
     <p>開発者：Little Orange Studio<br>連絡先メール：linguisheng1992@gmail.com</p>
     <p>本ポリシーに関するご質問や、特定のデータ処理について確認したい点がある場合は、上記の連絡先または App Store 商品ページ記載の開発者連絡先までお問い合わせください。内容に実質的な変更がある場合は、本ページの更新日を改定し、アプリ内の「アプリについて · データとプライバシー」もあわせて修正したうえで新バージョンを公開します。</p>
   </article>
