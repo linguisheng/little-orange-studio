@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://linguisheng.github.io/little-orange-studio/sitemap.xml
