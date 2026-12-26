@@ -115,11 +115,11 @@
     <h2>五、权限逐项用途</h2>
     <table>
       <tr><th>相机</th><td>用于拍摄旅行视频，并将你选择保留的录像导入当前旅程。</td></tr>
-      <tr><th>麦克风</th><td>用于在旅行录像中保留人物对白和现场环境原声。</td></tr>
+      <tr><th>麦克风</th><td>用于在旅行录像中保留人物对白和现场环境原声。你点「说一句，自动转文字」时，也用来录你说的话；录音存在手机里，旅记不会上传。</td></tr>
       <tr><th>相册读取</th><td>用于选择已有旅行照片和视频并复制到旅记项目，不会修改或删除相册原片。照片或视频如果还在 iCloud，系统会联网把它下载下来。</td></tr>
       <tr><th>相册写入</th><td>用于在你明确点击后，把已经导出的旅行成片添加到苹果相册；不读取或删除相册内容。</td></tr>
       <tr><th>大致位置</th><td>用于在你拍摄视频或主动为已有素材补录地点时读取一次大致位置；拒绝后仍可手动补录，也不会持续定位。</td></tr>
-      <tr><th>语音识别</th><td>用于将你选择的旅行原声短片段在本机转为文字，帮助回听校正和确认选段。使用 iOS 自带的 Speech 框架并强制在本机识别；如果这台设备没有对应语言的本机模型，会直接提示不可用，不会改走网络。</td></tr>
+      <tr><th>语音识别</th><td>用于将你选择的旅行原声短片段在本机转为文字，帮助回听校正和确认选段。也用来把你说的那句话转成文字。使用 iOS 自带的 Speech 框架并强制在本机识别；如果这台设备没有对应语言的本机模型，会直接提示不可用，不会改走网络。</td></tr>
       <tr><th>本地网络</th><td>用于连接你填写的本地 AI 服务，只发送页面中列出的生成需求文字。</td></tr>
     </table>
 
@@ -179,11 +179,11 @@
     <h2>5. Permissions Breakdown</h2>
     <table>
       <tr><th>Camera</th><td>Used to shoot travel videos and bring the clips you choose to keep into your current trip.</td></tr>
-      <tr><th>Microphone</th><td>Used to record dialogue and ambient sound in your travel videos.</td></tr>
+      <tr><th>Microphone</th><td>Used to record dialogue and ambient sound in your travel videos. When you tap “Say a line to auto-transcribe”, it also records what you say; recordings are stored on your iPhone, and the app never uploads them.</td></tr>
       <tr><th>Photo Library (Read)</th><td>Used to pick existing travel photos and videos and copy them into your project. It never modifies or deletes the originals in your Photos library. If a photo or video you choose is still in iCloud, iOS downloads it over the network.</td></tr>
       <tr><th>Photo Library (Add/Write)</th><td>Used only when you explicitly tap to save an already exported travel video to Apple Photos. It does not read or delete anything in your Photos library.</td></tr>
       <tr><th>Approximate Location</th><td>Read once when you shoot a video or when you manually add a location to an existing clip. If you deny permission, you can still enter locations manually; location is never tracked continuously.</td></tr>
-      <tr><th>Speech Recognition</th><td>Transcribes short travel audio clips you select on-device to help you review and pick segments. It uses iOS's built-in Speech framework and forces on-device recognition—if your device does not have the offline model for that language, it simply tells you it is unavailable and never sends audio over the network.</td></tr>
+      <tr><th>Speech Recognition</th><td>Transcribes short travel audio clips you select on-device to help you review and pick segments. Also used to turn what you say into text. It uses iOS's built-in Speech framework and forces on-device recognition—if your device does not have the offline model for that language, it simply tells you it is unavailable and never sends audio over the network.</td></tr>
       <tr><th>Local Network</th><td>Used to connect to a local AI service you configure, sending only the generation prompt text listed on this page.</td></tr>
     </table>
 
@@ -243,11 +243,11 @@
     <h2>5. 各アクセス権限の利用目的</h2>
     <table>
       <tr><th>カメラ</th><td>旅の動画を撮影し、残すと選んだ録画データを現在の旅へ取り込むために使用します。</td></tr>
-      <tr><th>マイク</th><td>旅の動画に人物の会話や現地の環境音を残すために使用します。</td></tr>
+      <tr><th>マイク</th><td>旅の動画に人物の会話や現地の環境音を残すために使用します。「ひと言話すと自動で文字起こしします」をタップしたときは、あなたの話した言葉の録音にも使用します。録音は iPhone に保存され、本アプリがアップロードすることはありません。</td></tr>
       <tr><th>写真ライブラリの読み取り</th><td>既存の旅の写真や動画を選んでプロジェクトへコピーするために使用します。写真アプリの元データを変更または削除することはありません。選んだ写真や動画が iCloud にある場合は、システムがネットワーク経由でダウンロードします。</td></tr>
       <tr><th>写真ライブラリへの書き込み</th><td>お客様が明示的にタップしたときにのみ、書き出し済みの完成動画を Apple「写真」アプリへ追加するために使用します。写真ライブラリの内容を読み取ったり削除したりすることはありません。</td></tr>
       <tr><th>おおよその位置情報</th><td>動画を撮影したとき、または既存素材に手動で撮影地を補記するときに 1 回だけおおよその位置を取得します。許可しない場合でも手動で入力でき、バックグラウンドで継続的に測位することはありません。</td></tr>
-      <tr><th>音声認識</th><td>選択した旅の音声クリップを端末内で文字起こしし、聞き直しや区間確認を助けるために使用します。iOS 標準の Speech フレームワークをオンデバイス処理限定で使用しており、対応言語のオフラインモデルが端末にない場合は利用不可と表示され、ネットワーク経由に切り替わることはありません。</td></tr>
+      <tr><th>音声認識</th><td>選択した旅の音声クリップを端末内で文字起こしし、聞き直しや区間確認を助けるために使用します。話した言葉を文字にするためにも使用します。iOS 標準の Speech フレームワークをオンデバイス処理限定で使用しており、対応言語のオフラインモデルが端末にない場合は利用不可と表示され、ネットワーク経由に切り替わることはありません。</td></tr>
       <tr><th>ローカルネットワーク</th><td>お客様が入力・設定したローカル AI サービスに接続するために使用し、本ページに記載した生成条件のテキストのみを送信します。</td></tr>
     </table>
 
